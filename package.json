@@ -1,0 +1,20 @@
+{
+  "name": "mutanox-api-stripe",
+  "version": "1.0.0",
+  "description": "API para processar webhooks da Stripe e enviar para Discord",
+  "main": "api/webhook.js",
+  "scripts": {
+    "start": "node api/webhook.js",
+    "dev": "node api/webhook.js"
+  },
+  "dependencies": {
+    "stripe": "^16.12.0",
+    "axios": "^1.7.7"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": ["stripe", "webhook", "discord", "vercel"],
+  "author": "MutanoX",
+  "license": "MIT"
+}
